@@ -1,6 +1,6 @@
 # Employee Leave Management System
 
-**Shivam Singh** · SAP ABAP Technical Consultant portfolio
+**Shivansh Kumar** · SAP ABAP Technical Consultant portfolio
 
 LeaveFlow demonstrates how an employee submits time off, how the assigned manager records a decision and how HR reviews the result. It includes classic SAP ABAP source and a separate interactive browser simulation.
 
